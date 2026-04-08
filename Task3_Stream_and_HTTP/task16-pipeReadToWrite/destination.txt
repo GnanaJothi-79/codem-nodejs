@@ -1,0 +1,5 @@
+Line 1: Node.js streams
+Line 2: are very efficient
+Line 3: for large files
+Line 4: using pipe method
+Line 5: end of file
