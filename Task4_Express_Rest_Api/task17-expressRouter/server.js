@@ -1,0 +1,13 @@
+const express=require('express');
+const app=express();
+const userRoutes=require('./routes/users');
+const PORT=3000;
+app.use(express.json());
+app.use('/api/users',userRoutes);
+app.get('/', (req,res)=>{
+    res.json({ message:"Main server running" });
+});
+app.use((req,res)=>{
+    res.status(404).json({error:"Route not found"});
+});
+app.listen(PORT,()=>console.log(`Server running`));
